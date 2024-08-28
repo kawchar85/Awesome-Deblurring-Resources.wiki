@@ -26,13 +26,13 @@ Each year’s page includes a list of papers along with their venues, links, and
 
 Discover datasets related to deblurring:
 
-- [GoPro](./datasets/gopro.md)
-- [REDS](./datasets/reds.md)
-- [DPDD](./datasets/dpdd.md)
-- [HIDE](./datasets/hide.md)
-- [RealBlur](./datasets/realblur.md)
-- [CelebA](./datasets/celebA.md)
-- [Deblur-NeRF](./datasets/deblur-nerf.md)
-- [RSBlur](./datasets/rsblur.md)
+- [GoPro](./datasets.md)
+- [REDS](./datasets.md)
+- [DPDD](./datasets.md)
+- [HIDE](./datasets.md)
+- [RealBlur](./datasets.md)
+- [CelebA](./datasets.md)
+- [Deblur-NeRF](./datasets.md)
+- [RSBlur](./datasets.md)
 
 Each dataset page provides detailed information, including descriptions and links.
